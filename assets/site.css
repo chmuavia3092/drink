@@ -484,7 +484,7 @@ html.js [data-reveal="left"].in,html.js [data-reveal="right"].in{transform:none}
 .p-rating{margin-top:30px;display:flex;align-items:center;gap:12px;font-size:13px;color:var(--stageMuted,#a8b0bd)}
 .p-rating b{color:var(--stageInk,#f2ede6);font-weight:600}
 .p-rating .stars{color:var(--accent,#cf9e61);letter-spacing:2px;font-size:14px}
-.p-media-full{position:relative;overflow:hidden;min-height:100%}
+.p-media-full{position:relative;overflow:hidden;min-height:100%;margin:0}
 .p-media-full img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 44%}
 .p-media-full figcaption{position:absolute;left:24px;bottom:20px;font-size:11.5px;color:#fff;opacity:.8}
 
