@@ -1,0 +1,9 @@
+node_modules/
+.vercel/
+.taste-skill/
+*.log
+nocturne.html
+nocturne-preview.html
+nocturne.template.html
+build.mjs
+fonts.css
