@@ -1,7 +1,7 @@
 (function(){
   "use strict";
   var doc=document.documentElement;
-  var reduce=matchMedia("(prefers-reduced-motion: reduce)").matches && !doc.classList.contains("force-motion");
+  var reduce=doc.classList.contains("no-motion");
   var fine=matchMedia("(pointer:fine)").matches;
 
   /* sticky header tone */

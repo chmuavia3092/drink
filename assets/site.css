@@ -624,12 +624,10 @@ html.js [data-reveal="left"].in,html.js [data-reveal="right"].in{transform:none}
   .drawer{width:100%}
 }
 
-@media (prefers-reduced-motion: reduce){
-  html:not(.force-motion){scroll-behavior:auto}
-  html:not(.force-motion) *{transition:none!important;animation:none!important}
-  html:not(.force-motion) [data-reveal]{opacity:1!important;transform:none!important}
-  html:not(.force-motion) .scroll-cue .dot{animation:none!important}
-  html:not(.force-motion) ::view-transition-group(*),html:not(.force-motion) ::view-transition-old(*),html:not(.force-motion) ::view-transition-new(*){animation:none!important}
-}
+html.no-motion{scroll-behavior:auto}
+html.no-motion *{transition:none!important;animation:none!important}
+html.no-motion [data-reveal]{opacity:1!important;transform:none!important}
+html.no-motion .scroll-cue .dot{animation:none!important}
+html.no-motion ::view-transition-group(*),html.no-motion ::view-transition-old(*),html.no-motion ::view-transition-new(*){animation:none!important}
 
 @view-transition{navigation:auto}

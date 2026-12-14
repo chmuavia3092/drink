@@ -7,3 +7,5 @@ nocturne-preview.html
 nocturne.template.html
 build.mjs
 fonts.css
+.vercel
+.env*

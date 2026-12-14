@@ -6,7 +6,7 @@
   var prevBtn=document.getElementById("prev"), nextBtn=document.getElementById("next");
   var cart=document.querySelector(".hero .cart");
   /* ?motion=full is an explicit review override for machines with motion off */
-  var reduced=matchMedia("(prefers-reduced-motion: reduce)").matches && !/[?&]motion=full\b/.test(location.search);
+  var reduced=document.documentElement.classList.contains("no-motion");
 
   var S=slides.map(function(el){
     return {

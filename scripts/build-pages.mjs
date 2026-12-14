@@ -208,7 +208,7 @@ const head = (p) => `<!doctype html>
 <link rel="stylesheet" href="assets/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
 <script>
-(function(){var d=document.documentElement;d.classList.add("js");if(/[?&]motion=full\\b/.test(location.search))d.classList.add("force-motion");})();
+(function(){var d=document.documentElement;d.classList.add("js");if(/[?&]motion=off\\b/.test(location.search))d.classList.add("no-motion");})();
 </script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Product","name":"Nocturne ${p.name}","image":"${IMG.night}","description":${JSON.stringify(p.tagline)},"brand":{"@type":"Brand","name":"Nocturne"},"offers":{"@type":"Offer","priceCurrency":"USD","price":"6.50","availability":"https://schema.org/InStock"}}
